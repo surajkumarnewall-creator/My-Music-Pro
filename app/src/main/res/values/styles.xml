@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyMusicPro" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#1DB954</item>
+        <item name="colorPrimaryDark">#121212</item>
+        <item name="colorAccent">#1DB954</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+</resources>
